@@ -1,0 +1,106 @@
+# Stock API – TP Final Taller de Programación 2
+
+API RESTful en Node.js + Express para la gestión de productos de stock.
+
+Este proyecto utiliza **persistencia en archivo JSON local**, cumpliendo los requerimientos del examen.
+
+---
+
+## 📦 Tecnologías utilizadas
+
+- Node.js + Express
+- File System (fs) para persistencia en JSON
+- Morgan (logs HTTP)
+- UUID (generación de IDs)
+- Middleware de autenticación con **x-api-key**
+
+---
+
+## 📁 Estructura del proyecto
+
+
+```bash
+📂 stock-api/
+├── 📂 src/
+│   ├── 📂 controllers/      # Lógica de negocio
+│   ├── 📂 repository/       # Acceso a datos (JSON)
+│   ├── 📂 services/         # Lógica de negocio
+│   ├── 📂 config/           # Configuración de la app
+│   ├── 📂 database          #  si se elige DB_PROVIDER=json
+│   ├── 📂 middlewares/      # Middleware de autenticación
+│   ├── 📂 models/           # Modelo de datos (Stock)
+│   ├── 📂 routes/           # Rutas de la API
+│   ├── 📂 utils/            # Funciones auxiliares
+│   └── 📄 server.js            # Configuración de Express
+├── 📂 test/                 # Archivo JSON de persistencia
+├── 📄 .env                  # Variables de entorno
+├── 📄 package.json          # Dependencias y scripts
+└── 📄 README.md             # Documentación
+```
+---
+
+
+## Instalación y ejecución
+
+1. Clona el repositorio:
+   ```bash
+   git clone https://github.com/JuuHood/Final-Taller-de-Programaci-n2
+   cd stock-api
+   ```
+
+2. Instala las dependencias:
+   ```bash
+   npm install
+   ```
+
+3. Configura la API Key en `.env`:
+   ```env
+   API_KEY=soy-una-api-key
+
+   Levantar el proyecto
+    npm run dev
+
+
+El servidor se iniciará en:
+http://localhost:3000
+
+# Endpoints principales
+
+Base URL: http://localhost:3000/api/v1
+
+
+
+| Método | Ruta                              | Descripción                  | Auth |
+| ------ | --------------------------------- | ---------------------------- | ---- |
+| POST   | `/productos`                      | Crear producto               | No   |
+| GET    | `/productos`                      | Listar productos             | No   |
+| GET    | `/productos/:id`                  | Obtener producto por ID      | No   |
+| PUT    | `/productos/:id`                  | Editar producto              | Sí   |
+| DELETE | `/productos/:id`                  | Eliminar producto            | Sí   |
+| PATCH  | `/productos/:id/incremento-stock` | Incrementar stock (opcional) | Sí   |
+
+| Método | Ruta          | Descripción                                                      |
+| ------ | ------------- | ---------------------------------------------------------------- |
+| GET    | `/albums/csv` | Consume API externa, genera `albums_15.csv` y retorna el archivo |
+
+
+
+# Tests manuales (test.endpoints.http)
+
+El archivo tests/test.endpoints.http contiene pruebas listas para usar con la extensión REST Client de VSCode.
+
+Incluye:
+
+Crear producto
+
+Listar productos
+
+Obtener producto por ID
+
+Intento de update sin auth
+
+Update con x-api-key válida
+
+Delete con autorización
+
+Descarga del CSV

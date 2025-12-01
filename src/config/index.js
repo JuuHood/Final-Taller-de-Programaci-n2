@@ -8,7 +8,7 @@ const DB_PATH_DEFAULT = path.join(process.cwd(), "src", "database", "database.js
 
 export const config = {
   PORT: process.env.PORT || 3000,
-  API_KEY: process.env.API_KEY || "soy-una-api-key",
+  API_KEY: process.env.API_KEY || "Elvira_is_ALIVE",
   DB_PATH: process.env.DB_PATH || DB_PATH_DEFAULT,
 
 };

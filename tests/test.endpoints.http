@@ -1,0 +1,40 @@
+
+@id = 0887e24f-b2e3-4a38-8214-3adddd048acb
+### Crear producto
+POST http://localhost:3000/api/v1/productos
+Content-Type: application/json
+
+{
+  "producto": "1d Album",
+  "stockAmount": 20
+}
+
+### Listar productos
+GET http://localhost:3000/api/v1/productos
+
+### Obtener producto por id (reemplazar {{id}})
+GET http://localhost:3000/api/v1/productos/{{id}}
+
+### Intento de update sin auth (debería 401)
+PUT http://localhost:3000/api/v1/productos/{{id}}
+Content-Type: application/json
+
+{
+  "stockAmount": 20
+}
+
+### Update con x-api-key válida
+PUT http://localhost:3000/api/v1/productos/{{id}}
+Content-Type: application/json
+x-api-key: Elvira_is_ALIVE
+
+{
+  "incrementoStock": 5
+}
+
+### Delete protegido (con auth)
+DELETE http://localhost:3000/api/v1/productos/{{id}}
+x-api-key: Elvira_is_ALIVE
+
+### Albums CSV
+GET http://localhost:3000/api/v1/albums/csv

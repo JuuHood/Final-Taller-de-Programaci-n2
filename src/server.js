@@ -6,7 +6,7 @@ import express from "express";
 import morgan from "morgan";
 
 import productoRouter from "./routes/productoRoutes.js";
-
+import albumsRouter from "./routes/albumRoutes.js";   
 
 
 const app = express();
@@ -21,7 +21,8 @@ app.use(express.static("public"));
 // Productos
 app.use("/api/v1/productos", productoRouter);
 
- 
+// Albums CSV
+app.use("/api/v1", albumsRouter); 
 
 app.get("/", (req, res) => {
   res.send("API funcionando");

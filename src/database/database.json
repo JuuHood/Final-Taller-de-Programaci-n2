@@ -1,3 +1,22 @@
 {
-    "productos":[]
+  "productos": [
+    {
+      "id": "f089d87d-a330-4a14-b03a-59c95dac6939",
+      "producto": "Miley Cyrus album",
+      "stockAmount": 10,
+      "fechaIngreso": "2025-12-01"
+    },
+    {
+      "id": "b30dfe68-e6b0-406c-93e4-809ab7e227c4",
+      "producto": "5sos Album",
+      "stockAmount": 20,
+      "fechaIngreso": "2025-12-01"
+    },
+    {
+      "id": "43330b51-56f9-466e-8f4c-cf554e6da087",
+      "producto": "Miley Cyrus album",
+      "stockAmount": 10,
+      "fechaIngreso": "2025-12-01"
+    }
+  ]
 }
