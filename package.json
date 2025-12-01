@@ -1,0 +1,27 @@
+{
+  "name": "finaltp2",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "node --watch ./src/server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JuuHood/Final-Taller-de-Programaci-n2.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/JuuHood/Final-Taller-de-Programaci-n2/issues"
+  },
+  "homepage": "https://github.com/JuuHood/Final-Taller-de-Programaci-n2#readme",
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "morgan": "^1.10.1"
+  }
+}
