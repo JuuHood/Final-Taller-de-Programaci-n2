@@ -64,6 +64,18 @@ Este proyecto utiliza **persistencia en archivo JSON local**, cumpliendo los req
 El servidor se iniciará en:
 http://localhost:3000
 
+4.Validaciones implementadas
+
+producto: obligatorio, no vacío
+
+stockAmount: entero ≥ 0
+
+incrementoStock: entero ≥ 1
+
+fechaIngreso: formato ISO 8601 (YYYY-MM-DD)
+
+Rutas protegidas requieren:
+
 # Endpoints principales
 
 Base URL: http://localhost:3000/api/v1
